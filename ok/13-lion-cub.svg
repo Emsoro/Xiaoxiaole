@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <title>Lion Cub Avatar</title>
+  <defs>
+    <clipPath id="face">
+      <circle cx="100" cy="108" r="50"/>
+    </clipPath>
+  </defs>
+  <path d="M100 27 L112 42 L128 30 L133 49 L153 43 L151 62 L170 65 L161 81 L179 93 L165 105 L180 119 L163 129 L172 146 L153 147 L155 166 L136 158 L128 177 L112 164 L100 181 L88 164 L72 177 L64 158 L45 166 L47 147 L28 146 L37 129 L20 119 L35 105 L21 93 L39 81 L30 65 L49 62 L47 43 L67 49 L72 30 L88 42Z" fill="#5A2E22" stroke="#5A2E22" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="100" cy="106" r="62" fill="#4A241A" opacity=".45"/>
+  <circle cx="60" cy="66" r="14" fill="#F0A62F"/>
+  <circle cx="140" cy="66" r="14" fill="#F0A62F"/>
+  <circle cx="60" cy="66" r="8" fill="#E08422"/>
+  <circle cx="140" cy="66" r="8" fill="#E08422"/>
+  <circle cx="100" cy="108" r="50" fill="#F8B62D"/>
+  <g clip-path="url(#face)">
+    <path d="M88 58 L112 58 L118 106 L100 122 L82 106Z" fill="#FFD37A" opacity=".55"/>
+  </g>
+  <ellipse cx="77" cy="101" rx="9" ry="11" fill="#FFFFFF"/>
+  <ellipse cx="123" cy="101" rx="9" ry="11" fill="#FFFFFF"/>
+  <circle cx="79" cy="103" r="5" fill="#3A2A1C"/>
+  <circle cx="121" cy="103" r="5" fill="#3A2A1C"/>
+  <circle cx="81" cy="99" r="1.8" fill="#FFFFFF"/>
+  <circle cx="123" cy="99" r="1.8" fill="#FFFFFF"/>
+  <ellipse cx="66" cy="122" rx="9" ry="5.5" fill="#EE8992"/>
+  <ellipse cx="134" cy="122" rx="9" ry="5.5" fill="#EE8992"/>
+  <path d="M76 125 q12 -9 24 0 q-12 6 -24 0z M100 125 q12 -9 24 0 q-12 6 -24 0z" fill="#FFF7E8"/>
+  <path d="M94 122 l6 5 6 -5 -6 -3z" fill="#5A3727"/>
+  <path d="M100 130 v6 M100 136 q-9 10 -18 0 M100 136 q9 10 18 0" fill="none" stroke="#5A3727" stroke-width="4" stroke-linecap="round"/>
+</svg>

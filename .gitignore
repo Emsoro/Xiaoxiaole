@@ -66,3 +66,7 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Local QA artifacts
+build_log.txt
+微信图片_*.jpg

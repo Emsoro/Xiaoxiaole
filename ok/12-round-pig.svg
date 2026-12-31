@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <title>Round Pig Avatar</title>
+  <defs>
+    <clipPath id="face">
+      <circle cx="100" cy="110" r="61"/>
+    </clipPath>
+  </defs>
+  <path d="M66 78 C54 58 44 48 35 55 C26 64 39 92 60 100Z" fill="#E9A9B8"/>
+  <path d="M134 78 C146 58 156 48 165 55 C174 64 161 92 140 100Z" fill="#E9A9B8"/>
+  <path d="M59 79 C49 63 42 58 38 63 C34 69 45 87 57 92Z" fill="#C9798A"/>
+  <path d="M141 79 C151 63 158 58 162 63 C166 69 155 87 143 92Z" fill="#C9798A"/>
+  <circle cx="100" cy="110" r="61" fill="#EFB4BE"/>
+  <g clip-path="url(#face)">
+    <path d="M100 49 L100 171 L39 110Z" fill="#F6C7CF" opacity=".45"/>
+    <path d="M100 49 L100 171 L161 110Z" fill="#EAA6B3" opacity=".35"/>
+  </g>
+  <ellipse cx="77" cy="102" rx="9" ry="11" fill="#FFFFFF"/>
+  <ellipse cx="123" cy="102" rx="9" ry="11" fill="#FFFFFF"/>
+  <circle cx="79" cy="104" r="5" fill="#3E2B30"/>
+  <circle cx="121" cy="104" r="5" fill="#3E2B30"/>
+  <circle cx="81" cy="100" r="1.8" fill="#FFFFFF"/>
+  <circle cx="123" cy="100" r="1.8" fill="#FFFFFF"/>
+  <ellipse cx="65" cy="122" rx="11" ry="6" fill="#E97B8B"/>
+  <ellipse cx="135" cy="122" rx="11" ry="6" fill="#E97B8B"/>
+  <ellipse cx="100" cy="133" rx="29" ry="21" fill="#D98D9C"/>
+  <ellipse cx="89" cy="133" rx="4" ry="6.5" fill="#A95D6C"/>
+  <ellipse cx="111" cy="133" rx="4" ry="6.5" fill="#A95D6C"/>
+</svg>

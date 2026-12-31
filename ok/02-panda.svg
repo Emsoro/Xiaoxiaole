@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <title>Panda Avatar</title>
+  <circle cx="58" cy="52" r="24" fill="#24313B"/>
+  <circle cx="142" cy="52" r="24" fill="#24313B"/>
+  <ellipse cx="100" cy="108" rx="62" ry="58" fill="#FDFCF6"/>
+  <path d="M52 132 Q100 154 148 132 L148 150 Q100 170 52 150Z" fill="#E7E9E3" opacity=".7"/>
+  <ellipse cx="75" cy="96" rx="20" ry="25" transform="rotate(-18 75 96)" fill="#24313B"/>
+  <ellipse cx="125" cy="96" rx="20" ry="25" transform="rotate(18 125 96)" fill="#24313B"/>
+  <path d="M65 99 q11 -11 22 0 M113 99 q11 -11 22 0" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="100" cy="121" rx="9" ry="6" fill="#24313B"/>
+  <path d="M100 132 v5 M100 137 q-9 10 -18 0 M100 137 q9 10 18 0" fill="none" stroke="#5B1B2B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

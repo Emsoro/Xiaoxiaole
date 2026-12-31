@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <title>Bear Avatar</title>
+  <defs>
+    <clipPath id="face">
+      <circle cx="100" cy="110" r="60"/>
+    </clipPath>
+  </defs>
+  <circle cx="56" cy="66" r="18" fill="#D98038"/>
+  <circle cx="144" cy="66" r="18" fill="#D98038"/>
+  <circle cx="56" cy="66" r="10" fill="#C96A2C"/>
+  <circle cx="144" cy="66" r="10" fill="#C96A2C"/>
+  <circle cx="100" cy="110" r="60" fill="#E08A3C"/>
+  <g clip-path="url(#face)">
+    <path d="M40 112 Q100 134 160 112 L160 175 L40 175Z" fill="#C97430" opacity=".35"/>
+  </g>
+  <path d="M70 102 q11 -12 22 0 M108 102 q11 -12 22 0" fill="none" stroke="#6B3D24" stroke-width="5" stroke-linecap="round"/>
+  <path d="M70 120 Q100 108 130 120 L126 153 Q100 168 74 153Z" fill="#F6C48A"/>
+  <path d="M100 112 L108 132 L100 154 L92 132Z" fill="#FAD7A4" opacity=".75"/>
+  <ellipse cx="66" cy="124" rx="9" ry="5" fill="#EEA084"/>
+  <ellipse cx="134" cy="124" rx="9" ry="5" fill="#EEA084"/>
+  <ellipse cx="100" cy="126" rx="9" ry="6" fill="#5A3626"/>
+  <path d="M100 133 v7 M100 140 q-10 10 -19 0 M100 140 q10 10 19 0" fill="none" stroke="#6B442F" stroke-width="4" stroke-linecap="round"/>
+</svg>

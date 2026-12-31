@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <title>Gray Cat Avatar</title>
+  <defs>
+    <clipPath id="head">
+      <path d="M42 80 L54 42 L82 64 Q100 58 118 64 L146 42 L158 80 Q166 120 150 155 Q100 174 50 155 Q34 120 42 80Z"/>
+    </clipPath>
+  </defs>
+  <path d="M42 80 L54 42 L82 64Z" fill="#61676E"/>
+  <path d="M158 80 L146 42 L118 64Z" fill="#61676E"/>
+  <path d="M42 80 L54 42 L72 59Z" fill="#7C838A"/>
+  <path d="M158 80 L146 42 L128 59Z" fill="#7C838A"/>
+  <path d="M42 80 L54 42 L82 64 Q100 58 118 64 L146 42 L158 80 Q166 120 150 155 Q100 174 50 155 Q34 120 42 80Z" fill="#F2EDE2"/>
+  <g clip-path="url(#head)">
+    <path d="M34 38 H166 V108 Q130 118 100 110 Q70 118 34 108Z" fill="#666C72"/>
+  </g>
+  <path d="M68 101 q11 -11 22 0 M110 101 q11 -11 22 0" fill="none" stroke="#343B42" stroke-width="5" stroke-linecap="round"/>
+  <path d="M92 118 l8 6 8 -6 -8 -4z" fill="#E8899B"/>
+  <path d="M88 140 Q100 134 112 140 Q108 156 100 156 Q92 156 88 140Z" fill="#E85E79"/>
+  <g fill="none" stroke="#B9B8B0" stroke-width="2.5" stroke-linecap="round">
+    <path d="M61 124 L28 118 M61 130 L25 131 M61 136 L30 143"/>
+    <path d="M139 124 L172 118 M139 130 L175 131 M139 136 L170 143"/>
+  </g>
+</svg>
